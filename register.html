@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> KATASTROFAL HÅRDAG!!!</a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>HAR DU HAFT EN DÅRLIG HÅRDAG?</h1>
+      <section id="form-section">
+        <article id="form-info">
+          <h2>DEL DIN HISTORIE!!!</h2>
+        </article>
+
+        <form id="webform">
+          <div class="all-form">
+            <fieldset>
+              <div class="form-group">
+                <label for="Forvnavn">
+                  <legend>Fornavn</legend>
+                  <input type="text" name="Fornavn" id="Fornavn" />
+                </label>
+              </div>
+              <div class="form-group">
+                <label for="Efternavn">
+                  <legend>Efternavn</legend>
+                  <input type="text" name="Efternavn" id="Efternavn" />
+                </label>
+              </div>
+              <div class="form-group">
+                <label for="G-mail">
+                  <legend>Gmail</legend>
+                  <input type="email" name="G-mail" id="G-mail" />
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <h3>Må din historie deles på vores hjemme side?</h3>
+              <div class="radio">
+                <label for="Ja">
+                  <input type="radio" name="Svar" id="Ja" value="Ja" />
+                  Ja, det må den gerne
+                </label>
+                <label for="Ja-anonymt">
+                  <input
+                    type="radio"
+                    name="Svar"
+                    id="Ja-anonymt"
+                    value="Ja-anonymt"
+                  />
+                  Ja, men hold den anonymt
+                </label>
+                <label for="Nej">
+                  <input type="radio" name="Svar" id="Neh" value="Nej" />
+                  Nej, helst ikke
+                </label>
+              </div>
+            </fieldset>
+            <div class="historie-form">
+              <fieldset>
+                <label for="historie">
+                  <legend>
+                    Fortæl os om din mest episke hårkatastrofe, og hvordan du
+                    overlevede den med stil (eller i det mindste med humor). Del
+                    dine tricks, hacks og redningsmetoder!
+                  </legend>
+                  <legend>
+                    Du ved aldrig… din løsning kan være lige præcis dét, der
+                    redder en andens dag!
+                  </legend>
+                  <textarea
+                    name="historie"
+                    id="historie"
+                    rows="8"
+                    cols="50"
+                    placeholder="Skriv din historie her..."
+                  ></textarea>
+                </label>
+              </fieldset>
+            </div>
+            <button>Indsend→</button>
+          </div>
+        </form>
+      </section>
+      <section id="form-summary">
+        <h2>Summary</h2>
+        <article>
+          <div class="summary-form">
+            <p>Fornavn: <span id="first_name_output"></span></p>
+            <p>Efternavn: <span id="last_name_output"></span></p>
+            <p>Gmail: <span id="gmail_output"></span></p>
+            <p>Dele historie på hjemme side: <span id="dele_output"></span></p>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/burger.js"></script>
+    <!-- <script src="js/main.js"></script> -->
+  </body>
+</html>
