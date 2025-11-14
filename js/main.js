@@ -21,3 +21,66 @@ function updateInfoboxHår() {
   document.querySelector(".info-text .placeholder").textContent =
     "Rigtig dejlig nem måde at sætte dine krøller på plads hvis de ikke opfører sig ordenligt. En hår elastik og en børste kan være din bedste ven! Sæt det op i en lav eller høj hæstehale, lav en super sleek knold, eller lav en sød fletning i håret. Der er 1000 vis af muligheder! Krøllerne er mere eller mindre gemt væk, så du kan gå rundt uden der er nogen der ved du har en dårlig hår dag.";
   document.querySelector("#efficiency").textContent =
+    "Fordele: Er mindre tidskrævende, så er en super nem løsning til dig som er i en fart!";
+  document.querySelector("#requirement").textContent =
+    "Ulemper: Det kan tage flere omgange inden man er tilfreds med resultatet. Det kan også være begrænset hvilken hairstyles du kan lave hvis dine krøller er i meget kritisk tilstand...";
+}
+
+document.querySelector("#Hat").addEventListener("click", updateInfoboxHat);
+
+document.querySelector("#Hat").addEventListener("click", updateInfoboxHat);
+
+function updateInfoboxHat() {
+  console.log("updateInfoboxHat");
+  document.querySelector(".info-text h2").textContent = "TAG EN HAT PÅ!";
+  document.querySelector(".info-text .placeholder").textContent =
+    "Desperate times call for desperate measures! Når håret har sin helt egen vilje og opfører sig som en lille rebel, er det tid til at gribe til nødplanen: en hue, en kasket – eller en hat med attitude! Style dit hår, så det spiller sammen med din valgte hovedbeklædning, smæk den på hovedet med selvtillid og glem alt om hvad det er der gemmer sig under den!";
+  document.querySelector("#efficiency").textContent =
+    "Fordele: En løsning der ikke tager mere end 5 minutter.";
+  document.querySelector("#requirement").textContent =
+    "Ulemper: Det kræver at man har en hat, og en hat som ser godt ud og passer med ens outfit. Måske ikke så fedt at have både dårlig hår- og hat-dag...";
+}
+
+// summary
+
+const form = document.querySelector("form");
+
+const firstNameOutput = document.querySelector("#first_name_output");
+const lastNameOutput = document.querySelector("#last_name_output");
+const gmailOutput = document.querySelector("#gmail_output");
+const deleOutput = document.querySelector("#dele_output");
+
+function cancelPopup(event) {
+  event.preventDefault();
+  // Focus the first invalid field
+  const invalidField = form.querySelector(":invalid");
+  if (invalidField) {
+    invalidField.focus();
+  }
+}
+
+function handleSubmit(event) {
+  console.log("handle_submit");
+  event.preventDefault();
+
+  // 1. Saml værdierne fra formularen
+  const formdata = new FormData(form);
+  const firstName = formdata.get("first_name");
+  const lastName = formdata.get("last_name");
+  const email = formdata.get("gmail");
+  const dele = formdata.get("dele");
+  console.log(email);
+
+  // 2. Vis værdierne i de rigtige output-felter
+  firstNameOutput.textContent = firstName;
+  lastNameOutput.textContent = lastName;
+  gmailOutput.textContent = email;
+  deleOutput.textContent = dele;
+
+  form.reset();
+}
+
+if (form) {
+  form.addEventListener("invalid", cancelPopup, true);
+  form.addEventListener("submit", handleSubmit);
+}
