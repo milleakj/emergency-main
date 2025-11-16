@@ -21,7 +21,7 @@
           <a href="index.html"> KATASTROFAL HÅRDAG!!! </a>
         </div>
         <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="instruction.html">Tips </a></li>
           <li><a class="menuItem" href="register.html">Indberet</a></li>
         </ul>
         <button class="burger">
@@ -53,46 +53,84 @@
               Dit hår ligner en katastrofe? Her er 3 tips til hvordan du kan
               redde dit hår.
             </p>
-            <a href="" class="cta_btn">Se mere</a>
+            <a href="instruction.html" class="cta_btn">Se mere</a>
           </div>
         </article>
         <article class="daily_card">
-          <img src="" alt="teaser_img" />
+          <img src="img/check.webp" alt="teaser_img" />
           <div class="daily_text">
             <h2>Har du haft en dårlig hårdag?</h2>
             <p>Del DIN historie!</p>
-            <a href="" class="cta_btn">Se mere</a>
+            <a class="cta_btn" href="register.html">Se mere</a>
           </div>
         </article>
       </section>
       <section id="breaking">
         <article class="news_card">
-          <h3>Jeg vågnede med katastrofekrøller… på min bryllupsdag!!</h3>
+          <h3>JEG VÅGNEDE MED KATASTROFEKRØLLER... PÅ MIN BRYLLUPSDAG!!</h3>
           <p>
             Læs om Annes mareridt af en bryllupsdag, hvor krøllerne fik deres
             helt eget liv.
           </p>
-          <img src="" alt="news_img" />
           <a class="cta_btn" href="">Læs mere</a>
         </article>
         <article class="news_card">
-          <h3>Var lige ved at hente saksen...</h3>
+          <h3>VAR LIGE VED AT HENTE SAKSEN...</h3>
+          <img src="img/krøllesaks.webp" alt="news_img" />
           <p>
             Da håret stak helt af, nægtede Mille at give efter for saksen – og
             fandt i stedet tricket, der reddede hendes lokker. Lær af Mille!
           </p>
-          <img src="" alt="news_img" />
           <a class="cta_btn" href="">Læs mere</a>
         </article>
         <article class="news_card">
-          <h3>Når håret saboterer modeldrømmen!</h3>
+          <h3>NÅR HÅRET SABOTERER MODELDRØMMEN!</h3>
+          <img src="img/model.webp" alt="news_img" />
           <p>
             Første casting, perfektion forventet – men håret havde sin egen
             dagsorden. Læs Nadjas historie her.
           </p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+
+          <button popovertarget="news_popover" class="cta_btn">Læs mere</button>
         </article>
+
+        <!-- nyheden -->
+        <div id="news_popover" popover="auto">
+          <!-- Close button -->
+          <button popovertarget="news_popover" popovertargetaction="hide">
+            Luk
+          </button>
+
+          <h3 class="popover_h3">Når håret saboterer modeldrømmen!</h3>
+          <h4 class="popover_intro">
+            “Jeg troede alt var tabt. Mit hår var lige ved at sabotere min
+            drøm!”
+          </h4>
+          <h4>
+            Første casting, perfektion forventet – men håret havde sin egen
+            dagsorden. Dette er Nadja’s historie fra 2023 – en dag som lærte
+            hende alt om hendes krøller. Tag hendes hårde (bogstaveligt talt!)
+            erfaringer med dig – så du slipper for at ende i samme situation som
+            Nadja.
+          </h4>
+          <img src="img/model.webp" alt="" />
+          <p>
+            Contrary to popular belief, Lorem Ipsum is not simply random text.
+            It has roots in a piece of classical Latin literature from 45 BC,
+            making it over 2000 years old. Richard McClintock, a Latin professor
+            at Hampden-Sydney College in Virginia, looked up one of the more
+            obscure Latin words, consectetur, from a Lorem Ipsum passage, and
+            going through the
+          </p>
+          <p>
+            cites of the word in classical literature, discovered the
+            undoubtable source. Lorem Ipsum comes from sections 1.10.32 and
+            1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and
+            Evil) by Cicero, written in 45 BC. This book is a treatise on the
+            theory of ethics, very popular during the Renaissance. The first
+            line of Lorem Ipsum,
+          </p>
+        </div>
       </section>
     </main>
 
