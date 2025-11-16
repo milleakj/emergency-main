@@ -43,16 +43,16 @@ function updateInfoboxHat() {
 
 // summary
 
-const form = document.querySelector("form");
+const form = document.querySelector("#webform");
 
 const firstNameOutput = document.querySelector("#first_name_output");
 const lastNameOutput = document.querySelector("#last_name_output");
 const gmailOutput = document.querySelector("#gmail_output");
 const deleOutput = document.querySelector("#dele_output");
+const historieOutput = document.querySelector("#historie_output");
 
 function cancelPopup(event) {
   event.preventDefault();
-  // Focus the first invalid field
   const invalidField = form.querySelector(":invalid");
   if (invalidField) {
     invalidField.focus();
@@ -63,19 +63,21 @@ function handleSubmit(event) {
   console.log("handle_submit");
   event.preventDefault();
 
-  // 1. Saml værdierne fra formularen
   const formdata = new FormData(form);
-  const firstName = formdata.get("first_name");
-  const lastName = formdata.get("last_name");
-  const email = formdata.get("gmail");
-  const dele = formdata.get("dele");
-  console.log(email);
 
-  // 2. Vis værdierne i de rigtige output-felter
+  // Brug de korrekte navne fra HTML-formularen
+  const firstName = formdata.get("Fornavn");
+  const lastName = formdata.get("Efternavn");
+  const email = formdata.get("Gmail"); // <-- rettet
+  const dele = formdata.get("Svar"); // radio group
+  const historie = formdata.get("historie"); // textarea
+
+  // Sæt værdierne ind i output-felterne
   firstNameOutput.textContent = firstName;
   lastNameOutput.textContent = lastName;
   gmailOutput.textContent = email;
   deleOutput.textContent = dele;
+  historieOutput.textContent = historie;
 
   form.reset();
 }
