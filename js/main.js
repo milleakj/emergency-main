@@ -28,8 +28,6 @@ function updateInfoboxHår() {
 
 document.querySelector("#Hat").addEventListener("click", updateInfoboxHat);
 
-document.querySelector("#Hat").addEventListener("click", updateInfoboxHat);
-
 function updateInfoboxHat() {
   console.log("updateInfoboxHat");
   document.querySelector(".info-text h2").textContent = "TAG EN HAT PÅ!";

@@ -45,22 +45,43 @@
           <div class="all-form">
             <fieldset>
               <div class="form-group">
-                <label for="Fornavn">
-                  <legend>Fornavn</legend>
-                  <input type="text" name="Fornavn" id="Fornavn" required />
-                </label>
+                <label for="Fornavn">Fornavn</label>
+                <input
+                  type="text"
+                  id="first_name"
+                  name="Fornavn"
+                  aria-describedby="fnavn-error"
+                  required
+                />
+                <p class="error-message" id="fname-error">
+                  Please enter a value
+                </p>
               </div>
               <div class="form-group">
-                <label for="Efternavn">
-                  <legend>Efternavn</legend>
-                  <input type="text" name="Efternavn" id="Efternavn" required />
-                </label>
+                <label for="Efternavn">Efternavn</label>
+                <input
+                  type="text"
+                  id="Efternavn"
+                  name="Efternavn"
+                  aria-describedby="Enavn-error"
+                  required
+                />
+                <p class="error-message" id="Enavn-error">
+                  Please enter a value
+                </p>
               </div>
               <div class="form-group">
-                <label for="Gmail">
-                  <legend>Gmail</legend>
-                  <input type="email" name="Gmail" id="Gmail" required />
-                </label>
+                <label for="gmail">G-mail</label>
+                <input
+                  type="email"
+                  id="Gmail"
+                  name="Gmail"
+                  aria-describedby="Gmail-error"
+                  required
+                />
+                <p class="error-message" id="Gmail-error">
+                  Please enter a value
+                </p>
               </div>
             </fieldset>
 
@@ -68,15 +89,33 @@
               <h3>Må din historie deles på vores hjemmeside?</h3>
               <div class="radio">
                 <label>
-                  <input type="radio" name="Svar" value="Ja" required />
+                  <input
+                    type="radio"
+                    name="Svar"
+                    value="Ja"
+                    aria-describedby="historie-error"
+                    required
+                  />
                   Ja, det må den gerne
                 </label>
                 <label>
-                  <input type="radio" name="Svar" value="Ja-anonymt" />
+                  <input
+                    type="radio"
+                    name="Svar"
+                    value="Ja-anonymt"
+                    aria-describedby="historie-error"
+                    required
+                  />
                   Ja, men hold den anonymt
                 </label>
                 <label>
-                  <input type="radio" name="Svar" value="Nej" />
+                  <input
+                    type="radio"
+                    name="Svar"
+                    value="Nej"
+                    aria-describedby="historie-error"
+                    required
+                  />
                   Nej, helst ikke
                 </label>
               </div>
@@ -141,6 +180,6 @@
       </nav>
     </footer>
     <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
+    <script src="js/main.js"></script>
   </body>
 </html>
